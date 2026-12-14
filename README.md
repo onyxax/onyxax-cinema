@@ -22,9 +22,9 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list.svg?color=%23d97757" width="18" height="18" style="vertical-align:-4px; display:inline-block"> Quick Navigation
+## <img src="https://hylab.vercel.app/api/icons/list?color=d97757&size=32" width="18" height="18" style="vertical-align:-4px; display:inline-block"> Quick Navigation
 
-| <img src="https://api.iconify.design/lucide:users.svg?color=%23d97757" width="16" height="16" style="vertical-align:-2px; display:inline-block"> **For Everyone** | <img src="https://api.iconify.design/lucide:code-2.svg?color=%23d97757" width="16" height="16" style="vertical-align:-2px; display:inline-block"> **For Developers** |
+| <img src="https://hylab.vercel.app/api/icons/users?color=d97757&size=32" width="16" height="16" style="vertical-align:-2px; display:inline-block"> **For Everyone** | <img src="https://hylab.vercel.app/api/icons/code-2?color=d97757&size=32" width="16" height="16" style="vertical-align:-2px; display:inline-block"> **For Developers** |
 | :--- | :--- |
 | [Download](#download) — Get the app in 3 clicks | [Getting Started](#getting-started) — Run the code locally |
 | [Features](#features) — What you can watch & do | [Project Structure](#project-structure) — How the code is organized |
@@ -33,7 +33,7 @@
 ---
 
 <a id="overview"></a>
-## <img src="https://api.iconify.design/lucide:book-open.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Overview
+## <img src="https://hylab.vercel.app/api/icons/book-open?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Overview
 
 **Onyxax Cinema** aggregates **movies**, **TV series**, and **anime** into a single, beautifully crafted desktop interface.
 
@@ -46,24 +46,24 @@
 ---
 
 <a id="features"></a>
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Features
+## <img src="https://hylab.vercel.app/api/icons/sparkles?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Features
 
-| <img src="https://api.iconify.design/lucide:layout-grid.svg?color=%23d97757" width="14" height="14" style="vertical-align:-4px; display:inline-block"> | Feature | Details |
+| <img src="https://hylab.vercel.app/api/icons/layout-grid?color=d97757&size=32" width="14" height="14" style="vertical-align:-4px; display:inline-block"> | Feature | Details |
 | :---: | :--- | :--- |
-| <img src="https://api.iconify.design/lucide:film.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Catalog** | Movies, TV series & anime with posters, ratings, trailers & recommendations via **TMDB API** |
-| <img src="https://api.iconify.design/lucide:play.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Multi-Server Playback** | Multiple providers, **autoplay next episode**, resume from last position |
-| <img src="https://api.iconify.design/lucide:shield.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Safety Filtering** | Keyword blocklist + `adult` flags + **AniList** adult verification for anime |
-| <img src="https://api.iconify.design/lucide:globe.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Localization** | **10 languages** — `ar` `en` `fr` `es` `de` `it` `pt` `ru` `zh` `ja` • Auto `RTL` for Arabic & `Tajawal` font |
-| <img src="https://api.iconify.design/lucide:users.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Accounts & Profiles** | Email/password auth via **Supabase**, avatar upload via **Cloudinary**, personal library |
-| <img src="https://api.iconify.design/lucide:gamepad-2.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Discord Rich Presence** | Live title, `S01E05 • 57% • 19m left`, poster as `large_image`, app logo as permanent `small_image` |
-| <img src="https://api.iconify.design/lucide:refresh-cw.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Automatic Updates** | Checks **GitHub Releases** on startup, downloads & installs **silently or manually** |
-| <img src="https://api.iconify.design/lucide:lock.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Protected Player** | URLs generated in `main.ts`, never exposed in renderer source |
-| <img src="https://api.iconify.design/lucide:monitor.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Designed for Windows** | **NSIS** installer, silent-update support — *Windows 10/11* |
+| <img src="https://hylab.vercel.app/api/icons/film?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Catalog** | Movies, TV series & anime with posters, ratings, trailers & recommendations via **TMDB API** |
+| <img src="https://hylab.vercel.app/api/icons/play?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Multi-Server Playback** | Multiple providers, **autoplay next episode**, resume from last position |
+| <img src="https://hylab.vercel.app/api/icons/shield?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Safety Filtering** | Keyword blocklist + `adult` flags + **AniList** adult verification for anime |
+| <img src="https://hylab.vercel.app/api/icons/globe?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Localization** | **10 languages** — `ar` `en` `fr` `es` `de` `it` `pt` `ru` `zh` `ja` • Auto `RTL` for Arabic & `Tajawal` font |
+| <img src="https://hylab.vercel.app/api/icons/users?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Accounts & Profiles** | Email/password auth via **Supabase**, avatar upload via **Cloudinary**, personal library |
+| <img src="https://hylab.vercel.app/api/icons/gamepad-2?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Discord Rich Presence** | Live title, `S01E05 • 57% • 19m left`, poster as `large_image`, app logo as permanent `small_image` |
+| <img src="https://hylab.vercel.app/api/icons/refresh-cw?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Automatic Updates** | Checks **GitHub Releases** on startup, downloads & installs **silently or manually** |
+| <img src="https://hylab.vercel.app/api/icons/lock?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Protected Player** | URLs generated in `main.ts`, never exposed in renderer source |
+| <img src="https://hylab.vercel.app/api/icons/monitor?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> | **Designed for Windows** | **NSIS** installer, silent-update support — *Windows 10/11* |
 
 ---
 
 <a id="download"></a>
-## <img src="https://api.iconify.design/lucide:download.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Download
+## <img src="https://hylab.vercel.app/api/icons/download?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Download
 
 <p align="center">
   <a href="https://github.com/onyxax/onyxax-cinema/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-1.2.10-111827?style=for-the-badge&labelColor=111827&color=d97757&logo=windows&logoColor=white" alt="Download for Windows"></a>
@@ -73,9 +73,9 @@
 
 | Step | What to do | |
 | :---: | :--- | :---: |
-| **1** | Click the big **Download for Windows** button above | <img src="https://api.iconify.design/lucide:mouse-pointer-click.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> |
-| **2** | Open the downloaded `OnyxaxCinemaSetup1.2.10.exe` and click **Next → Install** | <img src="https://api.iconify.design/lucide:package-open.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> |
-| **3** | Open **Onyxax Cinema** from Desktop/Start and start watching | <img src="https://api.iconify.design/lucide:play.svg?color=%23d97757" width="16" height="16" style="vertical-align:-4px; display:inline-block"> |
+| **1** | Click the big **Download for Windows** button above | <img src="https://hylab.vercel.app/api/icons/mouse-pointer-click?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> |
+| **2** | Open the downloaded `OnyxaxCinemaSetup1.2.10.exe` and click **Next → Install** | <img src="https://hylab.vercel.app/api/icons/package-open?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> |
+| **3** | Open **Onyxax Cinema** from Desktop/Start and start watching | <img src="https://hylab.vercel.app/api/icons/play?color=d97757&size=32" width="16" height="16" style="vertical-align:-4px; display:inline-block"> |
 
 - **System:** Windows 10 / 11 (64-bit) — no extra setup.
 - **Updates:** The app checks on startup and can update silently — you don't need to do anything.
@@ -93,17 +93,17 @@
 ---
 
 <a id="tech-stack"></a>
-## <img src="https://api.iconify.design/lucide:layers.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Tech Stack
+## <img src="https://hylab.vercel.app/api/icons/layers?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Tech Stack
 
 | Layer | Technology |
 | :--- | :--- |
-| <img src="https://api.iconify.design/lucide:monitor.svg?color=%23d97757" width="14" height="14" style="vertical-align:-4px; display:inline-block"> Desktop Shell | **Electron 41** |
-| <img src="https://api.iconify.design/lucide:atom.svg?color=%23d97757" width="14" height="14" style="vertical-align:-4px; display:inline-block"> UI | **React 19** + **TypeScript** + **Vite 8** |
-| <img src="https://api.iconify.design/lucide:palette.svg?color=%23d97757" width="14" height="14" style="vertical-align:-4px; display:inline-block"> Styling | **Tailwind CSS 4** + CSS variables |
-| <img src="https://api.iconify.design/lucide:database.svg?color=%23d97757" width="14" height="14" style="vertical-align:-4px; display:inline-block"> Data | **TMDB API** • **Supabase** (auth) • **Cloudinary** (media) |
-| <img src="https://api.iconify.design/lucide:share-2.svg?color=%23d97757" width="14" height="14" style="vertical-align:-4px; display:inline-block"> State | **React Context + Hooks** |
-| <img src="https://api.iconify.design/lucide:languages.svg?color=%23d97757" width="14" height="14" style="vertical-align:-4px; display:inline-block"> i18n | **i18next** • 10 locales • RTL handling |
-| <img src="https://api.iconify.design/lucide:plug.svg?color=%23d97757" width="14" height="14" style="vertical-align:-4px; display:inline-block"> Integrations | **Discord RPC** • **PeerJS** |
+| <img src="https://hylab.vercel.app/api/icons/monitor?color=d97757&size=32" width="14" height="14" style="vertical-align:-4px; display:inline-block"> Desktop Shell | **Electron 41** |
+| <img src="https://hylab.vercel.app/api/icons/atom?color=d97757&size=32" width="14" height="14" style="vertical-align:-4px; display:inline-block"> UI | **React 19** + **TypeScript** + **Vite 8** |
+| <img src="https://hylab.vercel.app/api/icons/palette?color=d97757&size=32" width="14" height="14" style="vertical-align:-4px; display:inline-block"> Styling | **Tailwind CSS 4** + CSS variables |
+| <img src="https://hylab.vercel.app/api/icons/database?color=d97757&size=32" width="14" height="14" style="vertical-align:-4px; display:inline-block"> Data | **TMDB API** • **Supabase** (auth) • **Cloudinary** (media) |
+| <img src="https://hylab.vercel.app/api/icons/share-2?color=d97757&size=32" width="14" height="14" style="vertical-align:-4px; display:inline-block"> State | **React Context + Hooks** |
+| <img src="https://hylab.vercel.app/api/icons/languages?color=d97757&size=32" width="14" height="14" style="vertical-align:-4px; display:inline-block"> i18n | **i18next** • 10 locales • RTL handling |
+| <img src="https://hylab.vercel.app/api/icons/plug?color=d97757&size=32" width="14" height="14" style="vertical-align:-4px; display:inline-block"> Integrations | **Discord RPC** • **PeerJS** |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=electron,react,ts,vite,tailwind,supabase&perline=6" alt="Tech Icons">
@@ -112,22 +112,22 @@
 ---
 
 <a id="getting-started"></a>
-## <img src="https://api.iconify.design/lucide:rocket.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Getting Started
+## <img src="https://hylab.vercel.app/api/icons/rocket?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Getting Started
 
-### <img src="https://api.iconify.design/lucide:code-2.svg?color=%23d97757" width="16" height="16" style="vertical-align:-3px; display:inline-block"> For Developers & Contributors
+### <img src="https://hylab.vercel.app/api/icons/code-2?color=d97757&size=32" width="16" height="16" style="vertical-align:-3px; display:inline-block"> For Developers & Contributors
 
-#### <img src="https://api.iconify.design/lucide:check-circle.svg?color=%23d97757" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Prerequisites
+#### <img src="https://hylab.vercel.app/api/icons/check-circle?color=d97757&size=32" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Prerequisites
 
 - **Node.js** `22+`
 - **npm** `10+`
 
-#### <img src="https://api.iconify.design/lucide:download.svg?color=%23d97757" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Installation
+#### <img src="https://hylab.vercel.app/api/icons/download?color=d97757&size=32" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Installation
 
 ```bash
 npm install
 ```
 
-### <img src="https://api.iconify.design/lucide:key.svg?color=%23d97757" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Environment Variables
+### <img src="https://hylab.vercel.app/api/icons/key?color=d97757&size=32" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Environment Variables
 
 Copy the template and fill in your values:
 
@@ -146,14 +146,14 @@ cp .env.example .env
 | `VITE_DISCORD_CLIENT_ID` | Discord Application ID for Rich Presence | — |
 | `VITE_UPDATE_GITHUB_REPO` | `owner/repo` hosting release builds (updater) | — |
 
-### <img src="https://api.iconify.design/lucide:terminal.svg?color=%23d97757" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Development
+### <img src="https://hylab.vercel.app/api/icons/terminal?color=d97757&size=32" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Development
 
 ```bash
 npm run dev          # Renderer in browser (vite)
 npm run electron:dev # Full Electron app in dev mode
 ```
 
-### <img src="https://api.iconify.design/lucide:package.svg?color=%23d97757" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Production Build
+### <img src="https://hylab.vercel.app/api/icons/package?color=d97757&size=32" width="16" height="16" style="vertical-align:-3px; display:inline-block"> Production Build
 
 ```bash
 npm run typecheck    # TypeScript checks (renderer + Electron main)
@@ -167,7 +167,7 @@ The installer is written to `release/<version>/OnyxaxCinemaSetup<version>.exe`.
 ---
 
 <a id="project-structure"></a>
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Project Structure
+## <img src="https://hylab.vercel.app/api/icons/folder-tree?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Project Structure
 
 ```
 ├── electron/            # Electron main & preload processes
@@ -190,7 +190,7 @@ The installer is written to `release/<version>/OnyxaxCinemaSetup<version>.exe`.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:shield-check.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Security
+## <img src="https://hylab.vercel.app/api/icons/shield-check?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Security
 
 - **No secrets in git** — `.env` is ignored, only `.env.example` is tracked.
 - **Encrypted stream URLs** — resolver runs **exclusively in main process**; renderer receives only `iv:ciphertext`.
@@ -199,7 +199,7 @@ The installer is written to `release/<version>/OnyxaxCinemaSetup<version>.exe`.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:package-check.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Releases & Updates
+## <img src="https://hylab.vercel.app/api/icons/package-check?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> Releases & Updates
 
 1. Bump `version` in `package.json`
 2. Run `npm run dist` to produce the NSIS installer
@@ -210,7 +210,7 @@ The updater checks on startup (`App.tsx` → `CHECK_FOR_UPDATES`) and supports *
 
 ---
 
-## <img src="https://api.iconify.design/lucide:scale.svg?color=%23d97757" width="20" height="20" style="vertical-align:-4px; display:inline-block"> License
+## <img src="https://hylab.vercel.app/api/icons/scale?color=d97757&size=32" width="20" height="20" style="vertical-align:-4px; display:inline-block"> License
 
 **MIT** — see [LICENSE](LICENSE).
 
